@@ -185,8 +185,9 @@ img {
    4. 메인 비주얼 (.hero)
    ========================================= */
 .hero {
-  height: 640px;
-  background: url('../img/2023_disney2_top_bg.jpg') center/cover no-repeat;
+  height: 646px;
+  background: url('../img/2023_disney2_top_bg.jpg') center center no-repeat;
+  overflow: hidden;
 }
 
 .hero .inner {
@@ -196,7 +197,7 @@ img {
 .hero-title {
   position: absolute;
   top: 50%;
-  left: 20px;
+  left: 0;
   transform: translateY(-50%);
   text-align: center;
   z-index: 2;
@@ -214,20 +215,23 @@ img {
 
 .hero-drinks .drink1 {
   position: absolute;
-  left: 41%;
-  top: 12%;
+  left: 345px;
+  bottom: 52px;
+  z-index: 2;
 }
 
 .hero-drinks .drink2 {
   position: absolute;
-  right: 17%;
-  top: 6%;
+  right: -35px;
+  bottom: 118px;
+  z-index: 3;
 }
 
 .hero-drinks .drink3 {
   position: absolute;
-  right: 4%;
-  bottom: 11%;
+  left: 615px;
+  top: 45px;
+  z-index: 1;
 }
 
 /* =========================================
