@@ -204,7 +204,8 @@ img {
 }
 
 .hero-title img {
-  margin-bottom: 30px;
+  width: 340px;
+  margin-bottom: 28px;
 }
 
 .hero-drinks {
@@ -215,8 +216,9 @@ img {
 
 .hero-drinks .drink1 {
   position: absolute;
-  left: 345px;
+  left: 385px;
   bottom: 52px;
+  width: 280px;
   z-index: 2;
 }
 
