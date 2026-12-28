@@ -224,7 +224,7 @@ img {
 
 .hero-drinks .drink2 {
   position: absolute;
-  right: -120px;
+  right: -160px;
   bottom: 145px;
   width: 320px;
   z-index: 3;
@@ -232,7 +232,7 @@ img {
 
 .hero-drinks .drink3 {
   position: absolute;
-  left: 615px;
+  left: 565px;
   top: 45px;
   z-index: 1;
 }
