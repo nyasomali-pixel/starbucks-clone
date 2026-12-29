@@ -214,12 +214,29 @@ img {
   position: relative;
 }
 
+.hero-drinks img {
+  opacity: 0;
+  animation: heroFadeUp 0.8s ease forwards;
+}
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 .hero-drinks .drink1 {
   position: absolute;
   left: 385px;
   bottom: 52px;
   width: 280px;
   z-index: 2;
+  animation-delay: 0.3s;
 }
 
 .hero-drinks .drink2 {
@@ -228,6 +245,7 @@ img {
   bottom: 145px;
   width: 320px;
   z-index: 3;
+  animation-delay: 0.6s;
 }
 
 .hero-drinks .drink3 {
@@ -235,6 +253,7 @@ img {
   left: 615px;
   top: 45px;
   z-index: 1;
+  animation-delay: 0.9s;
 }
 
 /* =========================================
